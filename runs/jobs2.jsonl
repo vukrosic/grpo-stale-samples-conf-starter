@@ -1,0 +1,144 @@
+{"tag": "s500-lr0.0001-k0-clip", "script": "grpo.py", "args": {"sft": 500, "lr": 0.0001, "stale": 0, "corr": "clip"}}
+{"tag": "s500-lr0.0001-k4-none", "script": "grpo.py", "args": {"sft": 500, "lr": 0.0001, "stale": 4, "corr": "none"}}
+{"tag": "s500-lr0.0001-k4-clip", "script": "grpo.py", "args": {"sft": 500, "lr": 0.0001, "stale": 4, "corr": "clip"}}
+{"tag": "s500-lr0.0001-k4-dec", "script": "grpo.py", "args": {"sft": 500, "lr": 0.0001, "stale": 4, "corr": "dec"}}
+{"tag": "s500-lr0.0001-k4-tis", "script": "grpo.py", "args": {"sft": 500, "lr": 0.0001, "stale": 4, "corr": "tis"}}
+{"tag": "s500-lr0.0001-k4-m2", "script": "grpo.py", "args": {"sft": 500, "lr": 0.0001, "stale": 4, "corr": "m2"}}
+{"tag": "s500-lr0.0001-k16-none", "script": "grpo.py", "args": {"sft": 500, "lr": 0.0001, "stale": 16, "corr": "none"}}
+{"tag": "s500-lr0.0001-k16-clip", "script": "grpo.py", "args": {"sft": 500, "lr": 0.0001, "stale": 16, "corr": "clip"}}
+{"tag": "s500-lr0.0001-k16-dec", "script": "grpo.py", "args": {"sft": 500, "lr": 0.0001, "stale": 16, "corr": "dec"}}
+{"tag": "s500-lr0.0001-k16-tis", "script": "grpo.py", "args": {"sft": 500, "lr": 0.0001, "stale": 16, "corr": "tis"}}
+{"tag": "s500-lr0.0001-k16-m2", "script": "grpo.py", "args": {"sft": 500, "lr": 0.0001, "stale": 16, "corr": "m2"}}
+{"tag": "s500-lr0.0001-k32-none", "script": "grpo.py", "args": {"sft": 500, "lr": 0.0001, "stale": 32, "corr": "none"}}
+{"tag": "s500-lr0.0001-k32-clip", "script": "grpo.py", "args": {"sft": 500, "lr": 0.0001, "stale": 32, "corr": "clip"}}
+{"tag": "s500-lr0.0001-k32-dec", "script": "grpo.py", "args": {"sft": 500, "lr": 0.0001, "stale": 32, "corr": "dec"}}
+{"tag": "s500-lr0.0001-k32-tis", "script": "grpo.py", "args": {"sft": 500, "lr": 0.0001, "stale": 32, "corr": "tis"}}
+{"tag": "s500-lr0.0001-k32-m2", "script": "grpo.py", "args": {"sft": 500, "lr": 0.0001, "stale": 32, "corr": "m2"}}
+{"tag": "s500-lr0.0002-k0-clip", "script": "grpo.py", "args": {"sft": 500, "lr": 0.0002, "stale": 0, "corr": "clip"}}
+{"tag": "s500-lr0.0002-k4-none", "script": "grpo.py", "args": {"sft": 500, "lr": 0.0002, "stale": 4, "corr": "none"}}
+{"tag": "s500-lr0.0002-k4-clip", "script": "grpo.py", "args": {"sft": 500, "lr": 0.0002, "stale": 4, "corr": "clip"}}
+{"tag": "s500-lr0.0002-k4-dec", "script": "grpo.py", "args": {"sft": 500, "lr": 0.0002, "stale": 4, "corr": "dec"}}
+{"tag": "s500-lr0.0002-k4-tis", "script": "grpo.py", "args": {"sft": 500, "lr": 0.0002, "stale": 4, "corr": "tis"}}
+{"tag": "s500-lr0.0002-k4-m2", "script": "grpo.py", "args": {"sft": 500, "lr": 0.0002, "stale": 4, "corr": "m2"}}
+{"tag": "s500-lr0.0002-k16-none", "script": "grpo.py", "args": {"sft": 500, "lr": 0.0002, "stale": 16, "corr": "none"}}
+{"tag": "s500-lr0.0002-k16-clip", "script": "grpo.py", "args": {"sft": 500, "lr": 0.0002, "stale": 16, "corr": "clip"}}
+{"tag": "s500-lr0.0002-k16-dec", "script": "grpo.py", "args": {"sft": 500, "lr": 0.0002, "stale": 16, "corr": "dec"}}
+{"tag": "s500-lr0.0002-k16-tis", "script": "grpo.py", "args": {"sft": 500, "lr": 0.0002, "stale": 16, "corr": "tis"}}
+{"tag": "s500-lr0.0002-k16-m2", "script": "grpo.py", "args": {"sft": 500, "lr": 0.0002, "stale": 16, "corr": "m2"}}
+{"tag": "s500-lr0.0002-k32-none", "script": "grpo.py", "args": {"sft": 500, "lr": 0.0002, "stale": 32, "corr": "none"}}
+{"tag": "s500-lr0.0002-k32-clip", "script": "grpo.py", "args": {"sft": 500, "lr": 0.0002, "stale": 32, "corr": "clip"}}
+{"tag": "s500-lr0.0002-k32-dec", "script": "grpo.py", "args": {"sft": 500, "lr": 0.0002, "stale": 32, "corr": "dec"}}
+{"tag": "s500-lr0.0002-k32-tis", "script": "grpo.py", "args": {"sft": 500, "lr": 0.0002, "stale": 32, "corr": "tis"}}
+{"tag": "s500-lr0.0002-k32-m2", "script": "grpo.py", "args": {"sft": 500, "lr": 0.0002, "stale": 32, "corr": "m2"}}
+{"tag": "s500-lr0.0003-k4-none-stage", "script": "grpo.py", "args": {"sft": 500, "lr": 0.0003, "stale": 4, "corr": "none", "stale_mode": "stage"}}
+{"tag": "s500-lr0.0003-k4-clip-stage", "script": "grpo.py", "args": {"sft": 500, "lr": 0.0003, "stale": 4, "corr": "clip", "stale_mode": "stage"}}
+{"tag": "s500-lr0.0003-k4-tis-stage", "script": "grpo.py", "args": {"sft": 500, "lr": 0.0003, "stale": 4, "corr": "tis", "stale_mode": "stage"}}
+{"tag": "s500-lr0.0003-k8-none-stage", "script": "grpo.py", "args": {"sft": 500, "lr": 0.0003, "stale": 8, "corr": "none", "stale_mode": "stage"}}
+{"tag": "s500-lr0.0003-k8-clip-stage", "script": "grpo.py", "args": {"sft": 500, "lr": 0.0003, "stale": 8, "corr": "clip", "stale_mode": "stage"}}
+{"tag": "s500-lr0.0003-k8-tis-stage", "script": "grpo.py", "args": {"sft": 500, "lr": 0.0003, "stale": 8, "corr": "tis", "stale_mode": "stage"}}
+{"tag": "s500-lr0.0003-k16-none-stage", "script": "grpo.py", "args": {"sft": 500, "lr": 0.0003, "stale": 16, "corr": "none", "stale_mode": "stage"}}
+{"tag": "s500-lr0.0003-k16-clip-stage", "script": "grpo.py", "args": {"sft": 500, "lr": 0.0003, "stale": 16, "corr": "clip", "stale_mode": "stage"}}
+{"tag": "s500-lr0.0003-k16-tis-stage", "script": "grpo.py", "args": {"sft": 500, "lr": 0.0003, "stale": 16, "corr": "tis", "stale_mode": "stage"}}
+{"tag": "s500-lr0.0003-k32-none-stage", "script": "grpo.py", "args": {"sft": 500, "lr": 0.0003, "stale": 32, "corr": "none", "stale_mode": "stage"}}
+{"tag": "s500-lr0.0003-k32-clip-stage", "script": "grpo.py", "args": {"sft": 500, "lr": 0.0003, "stale": 32, "corr": "clip", "stale_mode": "stage"}}
+{"tag": "s500-lr0.0003-k32-tis-stage", "script": "grpo.py", "args": {"sft": 500, "lr": 0.0003, "stale": 32, "corr": "tis", "stale_mode": "stage"}}
+{"tag": "s500-lr0.001-k4-none-stage", "script": "grpo.py", "args": {"sft": 500, "lr": 0.001, "stale": 4, "corr": "none", "stale_mode": "stage"}}
+{"tag": "s500-lr0.001-k4-clip-stage", "script": "grpo.py", "args": {"sft": 500, "lr": 0.001, "stale": 4, "corr": "clip", "stale_mode": "stage"}}
+{"tag": "s500-lr0.001-k4-tis-stage", "script": "grpo.py", "args": {"sft": 500, "lr": 0.001, "stale": 4, "corr": "tis", "stale_mode": "stage"}}
+{"tag": "s500-lr0.001-k8-none-stage", "script": "grpo.py", "args": {"sft": 500, "lr": 0.001, "stale": 8, "corr": "none", "stale_mode": "stage"}}
+{"tag": "s500-lr0.001-k8-clip-stage", "script": "grpo.py", "args": {"sft": 500, "lr": 0.001, "stale": 8, "corr": "clip", "stale_mode": "stage"}}
+{"tag": "s500-lr0.001-k8-tis-stage", "script": "grpo.py", "args": {"sft": 500, "lr": 0.001, "stale": 8, "corr": "tis", "stale_mode": "stage"}}
+{"tag": "s500-lr0.001-k16-none-stage", "script": "grpo.py", "args": {"sft": 500, "lr": 0.001, "stale": 16, "corr": "none", "stale_mode": "stage"}}
+{"tag": "s500-lr0.001-k16-clip-stage", "script": "grpo.py", "args": {"sft": 500, "lr": 0.001, "stale": 16, "corr": "clip", "stale_mode": "stage"}}
+{"tag": "s500-lr0.001-k16-tis-stage", "script": "grpo.py", "args": {"sft": 500, "lr": 0.001, "stale": 16, "corr": "tis", "stale_mode": "stage"}}
+{"tag": "s500-lr0.001-k32-none-stage", "script": "grpo.py", "args": {"sft": 500, "lr": 0.001, "stale": 32, "corr": "none", "stale_mode": "stage"}}
+{"tag": "s500-lr0.001-k32-clip-stage", "script": "grpo.py", "args": {"sft": 500, "lr": 0.001, "stale": 32, "corr": "clip", "stale_mode": "stage"}}
+{"tag": "s500-lr0.001-k32-tis-stage", "script": "grpo.py", "args": {"sft": 500, "lr": 0.001, "stale": 32, "corr": "tis", "stale_mode": "stage"}}
+{"tag": "s1000-lr0.0001-k0-clip", "script": "grpo.py", "args": {"sft": 1000, "lr": 0.0001, "stale": 0, "corr": "clip"}}
+{"tag": "s1000-lr0.0001-k4-none", "script": "grpo.py", "args": {"sft": 1000, "lr": 0.0001, "stale": 4, "corr": "none"}}
+{"tag": "s1000-lr0.0001-k4-clip", "script": "grpo.py", "args": {"sft": 1000, "lr": 0.0001, "stale": 4, "corr": "clip"}}
+{"tag": "s1000-lr0.0001-k4-dec", "script": "grpo.py", "args": {"sft": 1000, "lr": 0.0001, "stale": 4, "corr": "dec"}}
+{"tag": "s1000-lr0.0001-k4-tis", "script": "grpo.py", "args": {"sft": 1000, "lr": 0.0001, "stale": 4, "corr": "tis"}}
+{"tag": "s1000-lr0.0001-k4-m2", "script": "grpo.py", "args": {"sft": 1000, "lr": 0.0001, "stale": 4, "corr": "m2"}}
+{"tag": "s1000-lr0.0001-k16-none", "script": "grpo.py", "args": {"sft": 1000, "lr": 0.0001, "stale": 16, "corr": "none"}}
+{"tag": "s1000-lr0.0001-k16-clip", "script": "grpo.py", "args": {"sft": 1000, "lr": 0.0001, "stale": 16, "corr": "clip"}}
+{"tag": "s1000-lr0.0001-k16-dec", "script": "grpo.py", "args": {"sft": 1000, "lr": 0.0001, "stale": 16, "corr": "dec"}}
+{"tag": "s1000-lr0.0001-k16-tis", "script": "grpo.py", "args": {"sft": 1000, "lr": 0.0001, "stale": 16, "corr": "tis"}}
+{"tag": "s1000-lr0.0001-k16-m2", "script": "grpo.py", "args": {"sft": 1000, "lr": 0.0001, "stale": 16, "corr": "m2"}}
+{"tag": "s1000-lr0.0001-k32-none", "script": "grpo.py", "args": {"sft": 1000, "lr": 0.0001, "stale": 32, "corr": "none"}}
+{"tag": "s1000-lr0.0001-k32-clip", "script": "grpo.py", "args": {"sft": 1000, "lr": 0.0001, "stale": 32, "corr": "clip"}}
+{"tag": "s1000-lr0.0001-k32-dec", "script": "grpo.py", "args": {"sft": 1000, "lr": 0.0001, "stale": 32, "corr": "dec"}}
+{"tag": "s1000-lr0.0001-k32-tis", "script": "grpo.py", "args": {"sft": 1000, "lr": 0.0001, "stale": 32, "corr": "tis"}}
+{"tag": "s1000-lr0.0001-k32-m2", "script": "grpo.py", "args": {"sft": 1000, "lr": 0.0001, "stale": 32, "corr": "m2"}}
+{"tag": "s1000-lr0.0002-k0-clip", "script": "grpo.py", "args": {"sft": 1000, "lr": 0.0002, "stale": 0, "corr": "clip"}}
+{"tag": "s1000-lr0.0002-k4-none", "script": "grpo.py", "args": {"sft": 1000, "lr": 0.0002, "stale": 4, "corr": "none"}}
+{"tag": "s1000-lr0.0002-k4-clip", "script": "grpo.py", "args": {"sft": 1000, "lr": 0.0002, "stale": 4, "corr": "clip"}}
+{"tag": "s1000-lr0.0002-k4-dec", "script": "grpo.py", "args": {"sft": 1000, "lr": 0.0002, "stale": 4, "corr": "dec"}}
+{"tag": "s1000-lr0.0002-k4-tis", "script": "grpo.py", "args": {"sft": 1000, "lr": 0.0002, "stale": 4, "corr": "tis"}}
+{"tag": "s1000-lr0.0002-k4-m2", "script": "grpo.py", "args": {"sft": 1000, "lr": 0.0002, "stale": 4, "corr": "m2"}}
+{"tag": "s1000-lr0.0002-k16-none", "script": "grpo.py", "args": {"sft": 1000, "lr": 0.0002, "stale": 16, "corr": "none"}}
+{"tag": "s1000-lr0.0002-k16-clip", "script": "grpo.py", "args": {"sft": 1000, "lr": 0.0002, "stale": 16, "corr": "clip"}}
+{"tag": "s1000-lr0.0002-k16-dec", "script": "grpo.py", "args": {"sft": 1000, "lr": 0.0002, "stale": 16, "corr": "dec"}}
+{"tag": "s1000-lr0.0002-k16-tis", "script": "grpo.py", "args": {"sft": 1000, "lr": 0.0002, "stale": 16, "corr": "tis"}}
+{"tag": "s1000-lr0.0002-k16-m2", "script": "grpo.py", "args": {"sft": 1000, "lr": 0.0002, "stale": 16, "corr": "m2"}}
+{"tag": "s1000-lr0.0002-k32-none", "script": "grpo.py", "args": {"sft": 1000, "lr": 0.0002, "stale": 32, "corr": "none"}}
+{"tag": "s1000-lr0.0002-k32-clip", "script": "grpo.py", "args": {"sft": 1000, "lr": 0.0002, "stale": 32, "corr": "clip"}}
+{"tag": "s1000-lr0.0002-k32-dec", "script": "grpo.py", "args": {"sft": 1000, "lr": 0.0002, "stale": 32, "corr": "dec"}}
+{"tag": "s1000-lr0.0002-k32-tis", "script": "grpo.py", "args": {"sft": 1000, "lr": 0.0002, "stale": 32, "corr": "tis"}}
+{"tag": "s1000-lr0.0002-k32-m2", "script": "grpo.py", "args": {"sft": 1000, "lr": 0.0002, "stale": 32, "corr": "m2"}}
+{"tag": "s1000-lr0.0003-k4-none-stage", "script": "grpo.py", "args": {"sft": 1000, "lr": 0.0003, "stale": 4, "corr": "none", "stale_mode": "stage"}}
+{"tag": "s1000-lr0.0003-k4-clip-stage", "script": "grpo.py", "args": {"sft": 1000, "lr": 0.0003, "stale": 4, "corr": "clip", "stale_mode": "stage"}}
+{"tag": "s1000-lr0.0003-k4-tis-stage", "script": "grpo.py", "args": {"sft": 1000, "lr": 0.0003, "stale": 4, "corr": "tis", "stale_mode": "stage"}}
+{"tag": "s1000-lr0.0003-k8-none-stage", "script": "grpo.py", "args": {"sft": 1000, "lr": 0.0003, "stale": 8, "corr": "none", "stale_mode": "stage"}}
+{"tag": "s1000-lr0.0003-k8-clip-stage", "script": "grpo.py", "args": {"sft": 1000, "lr": 0.0003, "stale": 8, "corr": "clip", "stale_mode": "stage"}}
+{"tag": "s1000-lr0.0003-k8-tis-stage", "script": "grpo.py", "args": {"sft": 1000, "lr": 0.0003, "stale": 8, "corr": "tis", "stale_mode": "stage"}}
+{"tag": "s1000-lr0.0003-k16-none-stage", "script": "grpo.py", "args": {"sft": 1000, "lr": 0.0003, "stale": 16, "corr": "none", "stale_mode": "stage"}}
+{"tag": "s1000-lr0.0003-k16-clip-stage", "script": "grpo.py", "args": {"sft": 1000, "lr": 0.0003, "stale": 16, "corr": "clip", "stale_mode": "stage"}}
+{"tag": "s1000-lr0.0003-k16-tis-stage", "script": "grpo.py", "args": {"sft": 1000, "lr": 0.0003, "stale": 16, "corr": "tis", "stale_mode": "stage"}}
+{"tag": "s1000-lr0.0003-k32-none-stage", "script": "grpo.py", "args": {"sft": 1000, "lr": 0.0003, "stale": 32, "corr": "none", "stale_mode": "stage"}}
+{"tag": "s1000-lr0.0003-k32-clip-stage", "script": "grpo.py", "args": {"sft": 1000, "lr": 0.0003, "stale": 32, "corr": "clip", "stale_mode": "stage"}}
+{"tag": "s1000-lr0.0003-k32-tis-stage", "script": "grpo.py", "args": {"sft": 1000, "lr": 0.0003, "stale": 32, "corr": "tis", "stale_mode": "stage"}}
+{"tag": "s1000-lr0.001-k4-none-stage", "script": "grpo.py", "args": {"sft": 1000, "lr": 0.001, "stale": 4, "corr": "none", "stale_mode": "stage"}}
+{"tag": "s1000-lr0.001-k4-clip-stage", "script": "grpo.py", "args": {"sft": 1000, "lr": 0.001, "stale": 4, "corr": "clip", "stale_mode": "stage"}}
+{"tag": "s1000-lr0.001-k4-tis-stage", "script": "grpo.py", "args": {"sft": 1000, "lr": 0.001, "stale": 4, "corr": "tis", "stale_mode": "stage"}}
+{"tag": "s1000-lr0.001-k8-none-stage", "script": "grpo.py", "args": {"sft": 1000, "lr": 0.001, "stale": 8, "corr": "none", "stale_mode": "stage"}}
+{"tag": "s1000-lr0.001-k8-clip-stage", "script": "grpo.py", "args": {"sft": 1000, "lr": 0.001, "stale": 8, "corr": "clip", "stale_mode": "stage"}}
+{"tag": "s1000-lr0.001-k8-tis-stage", "script": "grpo.py", "args": {"sft": 1000, "lr": 0.001, "stale": 8, "corr": "tis", "stale_mode": "stage"}}
+{"tag": "s1000-lr0.001-k16-none-stage", "script": "grpo.py", "args": {"sft": 1000, "lr": 0.001, "stale": 16, "corr": "none", "stale_mode": "stage"}}
+{"tag": "s1000-lr0.001-k16-clip-stage", "script": "grpo.py", "args": {"sft": 1000, "lr": 0.001, "stale": 16, "corr": "clip", "stale_mode": "stage"}}
+{"tag": "s1000-lr0.001-k16-tis-stage", "script": "grpo.py", "args": {"sft": 1000, "lr": 0.001, "stale": 16, "corr": "tis", "stale_mode": "stage"}}
+{"tag": "s1000-lr0.001-k32-none-stage", "script": "grpo.py", "args": {"sft": 1000, "lr": 0.001, "stale": 32, "corr": "none", "stale_mode": "stage"}}
+{"tag": "s1000-lr0.001-k32-clip-stage", "script": "grpo.py", "args": {"sft": 1000, "lr": 0.001, "stale": 32, "corr": "clip", "stale_mode": "stage"}}
+{"tag": "s1000-lr0.001-k32-tis-stage", "script": "grpo.py", "args": {"sft": 1000, "lr": 0.001, "stale": 32, "corr": "tis", "stale_mode": "stage"}}
+{"tag": "s2000-lr0.0003-k0-clip", "script": "grpo.py", "args": {"sft": 2000, "lr": 0.0003, "stale": 0, "corr": "clip"}}
+{"tag": "s2000-lr0.0003-k4-none", "script": "grpo.py", "args": {"sft": 2000, "lr": 0.0003, "stale": 4, "corr": "none"}}
+{"tag": "s2000-lr0.0003-k4-clip", "script": "grpo.py", "args": {"sft": 2000, "lr": 0.0003, "stale": 4, "corr": "clip"}}
+{"tag": "s2000-lr0.0003-k4-dec", "script": "grpo.py", "args": {"sft": 2000, "lr": 0.0003, "stale": 4, "corr": "dec"}}
+{"tag": "s2000-lr0.0003-k4-tis", "script": "grpo.py", "args": {"sft": 2000, "lr": 0.0003, "stale": 4, "corr": "tis"}}
+{"tag": "s2000-lr0.0003-k4-m2", "script": "grpo.py", "args": {"sft": 2000, "lr": 0.0003, "stale": 4, "corr": "m2"}}
+{"tag": "s2000-lr0.0003-k16-none", "script": "grpo.py", "args": {"sft": 2000, "lr": 0.0003, "stale": 16, "corr": "none"}}
+{"tag": "s2000-lr0.0003-k16-clip", "script": "grpo.py", "args": {"sft": 2000, "lr": 0.0003, "stale": 16, "corr": "clip"}}
+{"tag": "s2000-lr0.0003-k16-dec", "script": "grpo.py", "args": {"sft": 2000, "lr": 0.0003, "stale": 16, "corr": "dec"}}
+{"tag": "s2000-lr0.0003-k16-tis", "script": "grpo.py", "args": {"sft": 2000, "lr": 0.0003, "stale": 16, "corr": "tis"}}
+{"tag": "s2000-lr0.0003-k16-m2", "script": "grpo.py", "args": {"sft": 2000, "lr": 0.0003, "stale": 16, "corr": "m2"}}
+{"tag": "s2000-lr0.0003-k32-none", "script": "grpo.py", "args": {"sft": 2000, "lr": 0.0003, "stale": 32, "corr": "none"}}
+{"tag": "s2000-lr0.0003-k32-clip", "script": "grpo.py", "args": {"sft": 2000, "lr": 0.0003, "stale": 32, "corr": "clip"}}
+{"tag": "s2000-lr0.0003-k32-dec", "script": "grpo.py", "args": {"sft": 2000, "lr": 0.0003, "stale": 32, "corr": "dec"}}
+{"tag": "s2000-lr0.0003-k32-tis", "script": "grpo.py", "args": {"sft": 2000, "lr": 0.0003, "stale": 32, "corr": "tis"}}
+{"tag": "s2000-lr0.0003-k32-m2", "script": "grpo.py", "args": {"sft": 2000, "lr": 0.0003, "stale": 32, "corr": "m2"}}
+{"tag": "s2000-lr0.001-k0-clip", "script": "grpo.py", "args": {"sft": 2000, "lr": 0.001, "stale": 0, "corr": "clip"}}
+{"tag": "s2000-lr0.001-k4-none", "script": "grpo.py", "args": {"sft": 2000, "lr": 0.001, "stale": 4, "corr": "none"}}
+{"tag": "s2000-lr0.001-k4-clip", "script": "grpo.py", "args": {"sft": 2000, "lr": 0.001, "stale": 4, "corr": "clip"}}
+{"tag": "s2000-lr0.001-k4-dec", "script": "grpo.py", "args": {"sft": 2000, "lr": 0.001, "stale": 4, "corr": "dec"}}
+{"tag": "s2000-lr0.001-k4-tis", "script": "grpo.py", "args": {"sft": 2000, "lr": 0.001, "stale": 4, "corr": "tis"}}
+{"tag": "s2000-lr0.001-k4-m2", "script": "grpo.py", "args": {"sft": 2000, "lr": 0.001, "stale": 4, "corr": "m2"}}
+{"tag": "s2000-lr0.001-k16-none", "script": "grpo.py", "args": {"sft": 2000, "lr": 0.001, "stale": 16, "corr": "none"}}
+{"tag": "s2000-lr0.001-k16-clip", "script": "grpo.py", "args": {"sft": 2000, "lr": 0.001, "stale": 16, "corr": "clip"}}
+{"tag": "s2000-lr0.001-k16-dec", "script": "grpo.py", "args": {"sft": 2000, "lr": 0.001, "stale": 16, "corr": "dec"}}
+{"tag": "s2000-lr0.001-k16-tis", "script": "grpo.py", "args": {"sft": 2000, "lr": 0.001, "stale": 16, "corr": "tis"}}
+{"tag": "s2000-lr0.001-k16-m2", "script": "grpo.py", "args": {"sft": 2000, "lr": 0.001, "stale": 16, "corr": "m2"}}
+{"tag": "s2000-lr0.001-k32-none", "script": "grpo.py", "args": {"sft": 2000, "lr": 0.001, "stale": 32, "corr": "none"}}
+{"tag": "s2000-lr0.001-k32-clip", "script": "grpo.py", "args": {"sft": 2000, "lr": 0.001, "stale": 32, "corr": "clip"}}
+{"tag": "s2000-lr0.001-k32-dec", "script": "grpo.py", "args": {"sft": 2000, "lr": 0.001, "stale": 32, "corr": "dec"}}
+{"tag": "s2000-lr0.001-k32-tis", "script": "grpo.py", "args": {"sft": 2000, "lr": 0.001, "stale": 32, "corr": "tis"}}
+{"tag": "s2000-lr0.001-k32-m2", "script": "grpo.py", "args": {"sft": 2000, "lr": 0.001, "stale": 32, "corr": "m2"}}

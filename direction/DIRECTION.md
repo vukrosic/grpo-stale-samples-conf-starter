@@ -1,0 +1,7 @@
+# Research direction
+
+- Question (one sentence): How many updates of staleness can GRPO samples have before pass@1 drops, does the answer depend on the learning rate, and which published loss for stale samples is best?
+- One-sentence result: At each method's best learning rate, 32 steps of staleness cost every correction at most 0.019 pass@1 while ignoring staleness loses 0.27-0.46; the damage follows the measured learner-sampler gap (all 58 corrected runs above 0.2 nats lose more than 0.05), and above the tuned rate PPO clipping against the sampler beats the other losses in most settings.
+- Findings (numbers, runs, how they were checked): 366 runs of 3.9-6.8 s: 6 losses (ignore, clip, clip-higher, decoupled PPO, truncated IS, M2PO mask) x staleness 1-32 x learning rates 1e-4 to 1e-3 x 4 supervised starts (pass@1 0.06, 0.55, 0.78, 0.90), plus stage refresh for 3 losses. Rank correlation of gap with the change against on-policy -0.85 over 192 corrected runs. Clip beats decoupled PPO, truncated IS and M2PO in 15, 16 and 17 of 18 high-rate settings. Stage refresh beats fixed lag in 40 of 48 pairs. 12 runs rerun exactly by `reproduce.sh`.
+- Who it is for (one sentence): Anyone running asynchronous or off-policy GRPO who must pick a staleness bound, a learning rate and a correction loss.
+- What is not shown yet: pretrained language models, long answers where one clipped token blocks a reasoning step, comparison at equal wall-clock time, staleness above 32, and training longer than 100 steps.

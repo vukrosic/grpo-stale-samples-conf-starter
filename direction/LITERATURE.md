@@ -1,0 +1,7 @@
+# Closest published work
+
+Closest paper: Zheng et al. 2025, arXiv id: 2510.01161 (Prosperity before collapse: How far can off-policy RL reach with stale data on LLMs?): M2PO bounds the second moment of the importance weights, masks only extreme tokens, reports stable training with 256 updates of staleness on 1.7B-32B models, and argues that PPO clipping under staleness discards informative tokens; it does not cross staleness with the learning rate or report the learner-sampler gap as a predictor.
+
+Gap this starter takes: AReaL (Fu et al. 2025, arXiv 2505.24298) uses a decoupled PPO loss and a staleness bound; IMPALA (Espeholt et al. 2018, arXiv 1802.01561) truncates importance weights; Mu-GRPO (Tian et al. 2026, arXiv 2605.17570) trains in a few long stages with relaxed clipping and a negative-advantage veto; GRPO (Shao et al. 2024, arXiv 2402.03300) and DAPO (Yu et al. 2025, arXiv 2503.14476) clip against the sampler. No paper found crosses staleness with the learning rate and start strength, compares these five losses in one testbed, or tests whether the measured gap predicts the loss.
+
+Verdict: PARTLY KNOWN. That stale samples can match on-policy data with a suitable loss is known; that at a tuned learning rate every correction tolerates 32 steps, that the measured gap predicts the damage across losses, and that clipping against the sampler beats M2PO above the tuned rate at this scale are not measured. Search: web search on stale and off-policy samples in GRPO and asynchronous RL for language models, plus arXiv abstract pages of every cited id.
